@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Luna Voice Assistant",
+  "description": "A low-latency voice-enabled AI assistant named Luna, powered by Gemini 3.1 Flash Lite.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
